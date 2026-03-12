@@ -1,0 +1,134 @@
+; tests the flag output in the alu
+; but not debuggable, see alutest.jasm and branch.jasm
+
+; expected output
+; 0000 0000 start
+; 0001 0000 
+; 1111 1111 end
+
+ld r0 0xaa
+ld r1 0x56
+add r0 r1
+brnz wrong
+brnc wrong
+brnh wrong
+bral wrong
+
+brz a
+jmp wrong
+
+a:
+ld r2 0xcc
+ld r3 0x22
+add r2 r3
+brc wrong
+brh wrong
+brz wrong
+bral wrong
+
+brnz b
+jmp wrong
+
+b:
+ld r0 0x1a
+lsh r0
+brc wrong
+brnh wrong
+brz wrong
+bral wrong
+
+brh c
+jmp wrong
+
+c:
+ld r0 0x80
+lsh r0
+brnz wrong
+brnc wrong
+brh wrong
+bral wrong
+
+brnh d
+jmp wrong
+
+d:
+ld r2 0x11
+rsh r2
+brz wrong
+brnc wrong
+brnh wrong
+bral wrong
+
+brh e
+jmp wrong
+
+e:
+ld r2 0x00
+rsh r2
+brnz wrong
+brc wrong
+brh wrong
+bral wrong
+
+brnal f
+jmp wrong
+
+f:
+ld r0 0x12
+ld r1 0xad
+comp r1 r0
+brnz wrong
+brc wrong
+brh wrong
+brnal wrong
+
+bral g
+jmp wrong
+
+g:
+ld r1 0xaa
+ld r3 0xaa
+comp r1 r3
+brz wrong
+brc wrong
+brh wrong
+bral wrong
+
+ld r0 0x00
+ld r1 0x00
+or r1 r0
+brnz wrong
+
+ld r0 0x11
+ld r1 0x12
+or r1 r0
+brz wrong
+
+ld r0 0x00
+ld r1 0x69
+and r0 r1
+brnz wrong
+
+ld r2 0x01
+ld r3 0x05
+and r3 r2
+brz wrong
+
+ld r2 0xff
+not r2
+brnz wrong
+
+ld r1 0xab
+not r1
+brz wrong
+
+; end
+ld r3 0x10
+out r3
+ld r3 0xff
+out r3
+
+wrong:
+jmp wrong
+
+

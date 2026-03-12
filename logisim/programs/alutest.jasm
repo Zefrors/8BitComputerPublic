@@ -1,0 +1,49 @@
+; this tests the ALU operations
+
+; expected output:
+; 0000 0000 begin
+; 0011 0110 0x12 + 0x24
+; 0010 0000 0xAA & 0x24
+; 0011 0111 0x14 | 0x33
+; 1011 1011 ~0x44
+; 0101 0000 0xA8 << 1
+; 0111 0010 0xE5 >> 1
+; 0000 0000 0x30 == 0x31
+; 1111 1111 end
+
+ld r0 0x12
+ld r1 0x24
+add r0 r1 ; r0 = 0x36
+out r0
+
+ld r2 0xaa
+and r2 r1 ; r2 = 0x20
+out r2
+
+ld r0 0x14
+ld r1 0x33
+or r1 r0 ; r1 = 0x37
+out r1
+
+ld r3 0x44
+not r3 ; r3 = 0xbb
+out r3
+
+ld r1 0xa8
+lsh r1 ; r1 = 0x50
+out r1 
+
+ld r2 0xe5
+rsh r2 ; r2 = 0x72
+out r2 
+
+ld r2 0x31
+ld r1 0x30
+comp r2 r1
+out r2
+
+ld r0 0xff ; stop simulation
+out r0 
+
+here:
+jmp here

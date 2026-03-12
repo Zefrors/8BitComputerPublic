@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "CD40109BPWR")(type "KiCad")(uri "C:/Users/James/Documents/GitHub/8BitComputer/kicad/models/CD40109BPWR/CD40109BPWR.kicad_sym")(options "")(descr "logic level shifter"))
+)

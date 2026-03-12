@@ -1,0 +1,53 @@
+; this file tests the ld, st, and .data and .org instructions
+;
+; 0000 0000 start
+; 0101 0101
+; 0101 0010
+; 0110 1001
+; 0001 0000
+; 0010 0001
+; 0011 0010
+; 0100 0011
+; 1111 1111
+
+ldm r0 200
+out r0
+
+ldm r1 203
+out r1 
+
+ld r1 0x69
+st r1 200
+ldm r0 200
+out r0
+
+; test each of the registers
+ld r0 0x10
+ld r1 0x20
+ld r2 0x30
+ld r3 0x40
+
+st r0 100
+st r1 101
+st r2 102
+st r3 103
+
+ldm r3 100
+ldm r2 101
+ldm r1 102
+ldm r0 100
+
+out r0
+out r1
+out r2
+out r3
+
+; end
+ld r3 0xff
+out r3
+
+here:
+jmp here
+
+.org 200
+.data 0x55 0x54 0x53 0x52 0x51

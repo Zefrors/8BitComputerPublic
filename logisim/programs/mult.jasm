@@ -1,0 +1,19 @@
+; Computes r0 * r1, sends it to OUT. Does not work for r1 = 0
+ld r0 4
+ld r1 4
+
+ld r2 0xFF ; -1
+ld r3 0 ; output reg
+
+loop:
+add r3 r0 
+add r1 r2 ; r1 = r1-1
+brnz loop
+out r3 
+
+; output ff to end sim
+ld r3 0xff 
+out r3 
+
+here:
+jmp here

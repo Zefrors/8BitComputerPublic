@@ -1,0 +1,267 @@
+
+(kicad_symbol_lib (version 20211014) (generator kicad_symbol_editor)
+  (symbol "418117270908" (pin_names (offset 1.016)) (in_bom yes) (on_board yes)
+    (property "Reference" "S" (id 0) (at -12.9 1.14 90.0)
+      (effects (font (size 1.27 1.27)) (justify bottom))
+    )
+    (property "Value" "418117270908" (id 1) (at 12.065 -2.54 90.0)
+      (effects (font (size 1.27 1.27)) (justify bottom left))
+    )
+    (property "Footprint" "418117270908:418117270908" (id 2) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (symbol "418117270908_0_0"
+      (polyline
+        (pts (xy -10.16 -2.54) (xy -10.16 -0.535)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -10.16 5.08) (xy -10.16 3.075)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -9.66 -0.03) (xy -9.26 2.47)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -7.62 -2.54) (xy -7.62 -0.535)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -7.62 5.08) (xy -7.62 3.075)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -7.12 -0.03) (xy -6.72 2.47)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -5.08 -2.54) (xy -5.08 -0.535)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -5.08 5.08) (xy -5.08 3.075)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -4.58 -0.03) (xy -4.18 2.47)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -2.54 -2.54) (xy -2.54 -0.535)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -2.54 5.08) (xy -2.54 3.075)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -2.04 -0.03) (xy -1.64 2.47)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 0.0 -2.54) (xy 0.0 -0.535)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 0.0 5.08) (xy 0.0 3.075)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 0.5 -0.03) (xy 0.9 2.47)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 2.54 -2.54) (xy 2.54 -0.535)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 2.54 5.08) (xy 2.54 3.075)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 3.04 -0.03) (xy 3.44 2.47)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 5.08 -2.54) (xy 5.08 -0.535)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 5.08 5.08) (xy 5.08 3.075)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 5.58 -0.03) (xy 5.98 2.47)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 7.62 -2.54) (xy 7.62 -0.535)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 7.62 5.08) (xy 7.62 3.075)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 8.12 -0.03) (xy 8.52 2.47)) (stroke (width 0.254))
+      )
+      (circle (center -10.16 2.54) (radius 0.508)
+        (stroke (width 0.254)) (fill (type none))
+      )
+      (circle (center -10.16 0.0) (radius 0.508)
+        (stroke (width 0.254)) (fill (type none))
+      )
+      (circle (center -7.62 2.54) (radius 0.508)
+        (stroke (width 0.254)) (fill (type none))
+      )
+      (circle (center -7.62 0.0) (radius 0.508)
+        (stroke (width 0.254)) (fill (type none))
+      )
+      (circle (center -5.08 2.54) (radius 0.508)
+        (stroke (width 0.254)) (fill (type none))
+      )
+      (circle (center -5.08 0.0) (radius 0.508)
+        (stroke (width 0.254)) (fill (type none))
+      )
+      (circle (center -2.54 2.54) (radius 0.508)
+        (stroke (width 0.254)) (fill (type none))
+      )
+      (circle (center -2.54 0.0) (radius 0.508)
+        (stroke (width 0.254)) (fill (type none))
+      )
+      (circle (center 0.0 2.54) (radius 0.508)
+        (stroke (width 0.254)) (fill (type none))
+      )
+      (circle (center 0.0 0.0) (radius 0.508)
+        (stroke (width 0.254)) (fill (type none))
+      )
+      (circle (center 2.54 2.54) (radius 0.508)
+        (stroke (width 0.254)) (fill (type none))
+      )
+      (circle (center 2.54 0.0) (radius 0.508)
+        (stroke (width 0.254)) (fill (type none))
+      )
+      (circle (center 5.08 2.54) (radius 0.508)
+        (stroke (width 0.254)) (fill (type none))
+      )
+      (circle (center 5.08 0.0) (radius 0.508)
+        (stroke (width 0.254)) (fill (type none))
+      )
+      (circle (center 7.62 2.54) (radius 0.508)
+        (stroke (width 0.254)) (fill (type none))
+      )
+      (circle (center 7.62 0.0) (radius 0.508)
+        (stroke (width 0.254)) (fill (type none))
+      )
+      (rectangle (start -12.065 -2.54) (end 9.525 5.08)
+        (stroke (width 0.2)) (fill (type background))
+      )
+      (pin passive line (at -10.16 -5.08 90.0) (length 2.54)
+        (name "~"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "1"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -10.16 7.62 270.0) (length 2.54)
+        (name "~"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "A1"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -7.62 -5.08 90.0) (length 2.54)
+        (name "~"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "2"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -7.62 7.62 270.0) (length 2.54)
+        (name "~"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "A2"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -5.08 -5.08 90.0) (length 2.54)
+        (name "~"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "3"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -5.08 7.62 270.0) (length 2.54)
+        (name "~"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "A3"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -2.54 -5.08 90.0) (length 2.54)
+        (name "~"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "4"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -2.54 7.62 270.0) (length 2.54)
+        (name "~"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "A4"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at 0.0 -5.08 90.0) (length 2.54)
+        (name "~"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "5"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at 0.0 7.62 270.0) (length 2.54)
+        (name "~"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "A5"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at 2.54 -5.08 90.0) (length 2.54)
+        (name "~"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "6"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at 2.54 7.62 270.0) (length 2.54)
+        (name "~"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "A6"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at 5.08 -5.08 90.0) (length 2.54)
+        (name "~"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "7"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at 5.08 7.62 270.0) (length 2.54)
+        (name "~"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "A7"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at 7.62 -5.08 90.0) (length 2.54)
+        (name "~"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "8"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at 7.62 7.62 270.0) (length 2.54)
+        (name "~"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "A8"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+    )
+  )
+)

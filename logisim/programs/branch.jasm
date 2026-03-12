@@ -1,0 +1,63 @@
+; this program test the various branches
+;
+; expected output:
+; 0000 0000 start
+; 0000 0001 brz
+; 0000 0010 brc
+; 0000 0011 brh
+; 0000 0100 bral
+; 1111 1111 stop
+
+; testing brz / brnz
+ld r0 0x00
+ld r1 0x00
+add r1 r0
+brnz wrong
+brz a
+jmp wrong
+
+a: 
+ld r3 0x01
+out r3
+
+; testing brc / brnc
+brc wrong
+ld r0 0xfa
+lsh r0
+brc b
+jmp wrong
+
+b:
+ld r3 0x02
+out r3
+
+; testing brh / brnh
+ld r0 0x08
+ld r1 0x08
+add r0 r1
+brnh wrong
+brh c
+jmp wrong
+
+c:
+ld r3 0x03
+out r3
+
+; testing bral / brnal
+ld r0 0xab
+ld r1 0x99
+comp r0 r1
+brnal wrong
+bral d
+jmp wrong
+
+d:
+ld r3 0x04
+out r3
+
+ld r2 0xff
+out r2 ; stop test
+
+wrong: 
+jmp wrong
+

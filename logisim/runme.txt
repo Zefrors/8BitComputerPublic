@@ -1,0 +1,1 @@
+java -jar 'C:\Program Files\logisim-evolution\app\logisim-evolution-4.0.0-all.jar' .\alu.circ --tty table -load ..\assembler\fearme
